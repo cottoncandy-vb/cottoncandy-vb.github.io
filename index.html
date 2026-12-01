@@ -64,7 +64,7 @@
 <p>練習予定</p>
 
 <ul>
-    <li>2026/12/06</li>
+    <li><del></del>2026/12/06</del>（定員になりました）</li>
     <li>2026/12/27</li>
 </ul>
 
@@ -113,7 +113,14 @@
 <footer>
 <p><a class="sns-link" href="https://www.instagram.com/cottoncandy_vb/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"></rect><circle cx="12" cy="12" r="4.5"></circle><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"></circle></svg>Instagram @cottoncandy_vb</a></p>
 <p>©Cotton Candy </p>
-<p>最終更新：2026年11月26日</p>
+<p>最終更新：<span id="last-updated"></span></p>
+<script>
+(function(){
+  var d = new Date(document.lastModified);
+  var text = d.getFullYear() + "年" + (d.getMonth() + 1) + "月" + d.getDate() + "日";
+  document.getElementById("last-updated").textContent = text;
+})();
+</script>
 </footer>
 <script data-goatcounter="https://cottoncandy-vb.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
